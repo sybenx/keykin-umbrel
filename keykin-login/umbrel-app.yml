@@ -2,7 +2,7 @@ manifestVersion: 1
 id: keykin-login
 category: social
 name: Keykin Login
-version: "0.1.36"
+version: "0.1.37"
 tagline: The account page for your Keykin box
 icon: https://raw.githubusercontent.com/sybenx/keykin-umbrel/main/assets/keykin-login.svg
 description: >-
@@ -30,8 +30,8 @@ description: >-
 
   Beta: the way Keykin splits a key has not had an outside review.
 releaseNotes: >-
-  The Shared home section reads names and photos only from your home, signed in, now that
-  the home keeps them private. Someone who has shared no name shows as "No name shared".
+  Signing in from one of your sites now takes one question on one screen, then you're
+  back on the site. There are no more warnings about your own sites.
 developer: sybenx
 website: https://github.com/sybenx/keykin
 dependencies:

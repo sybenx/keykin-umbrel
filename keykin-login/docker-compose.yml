@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/sybenx/keykin-login:0.1.36@sha256:47ef51c2a6a301b471df6a5b0501605967d4580a3d20f3b76a5d6dd3529a28ce
+    image: ghcr.io/sybenx/keykin-login:0.1.37@sha256:33f3e13722c99bca704bd53a6e34bad55f9df95a3241a99db42c3431c18c01a1
     user: "1000:1000"
     restart: on-failure
     read_only: true
